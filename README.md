@@ -89,7 +89,6 @@ Dhruv Kotian
 
 This project demonstrates the integration of **AI with embedded systems**, showcasing real-world application in EV battery management.
 
-## License 
 
 ## License
 
