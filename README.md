@@ -52,9 +52,16 @@ ai-ev-bms/
 
 ## 📸 Project Images
 
-### 🔧 Hardware Setup
+### System Architecture
+![Architecture](images/architecture.jpg)
+
+### Hardware Setup
 
 ![Setup](images/setup.jpg)
+
+### Web Dashboard 
+
+![Dashboard](images/dashboard.jpg)
 
 ---
 
@@ -92,5 +99,4 @@ This project demonstrates the integration of **AI with embedded systems**, showc
 
 ## License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.  
-SPDX: MIT
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
